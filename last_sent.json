@@ -1,5 +1,10 @@
 {
   "titles": [
+    "中国对高性能机器人及关节灵巧手实施出口管制",
+    "英伟达强制海外云商部署Fleet Intelligence",
+    "奥尔特曼与布罗克曼提议超级智能动态上限",
+    "Hugging Face报告：开源仅落后闭源数月",
+    "Cursor更名Grok Build并入SpaceX体系",
     "小鹏IRON估值430亿明年1月启动量产",
     "存储芯片利润创纪录股价却回撤八成",
     "OpenAI反诉苹果窃密并胁迫供应商",
@@ -9,12 +14,7 @@
     "MiniMax内部模型自主复刻闭源二进制分析软件",
     "谷歌收紧Gmail数据接口引发开发者反弹",
     "Anthropic登陆纳斯达克联创身价超200亿美元",
-    "医疗大模型脱离硬件频现千万元级订单",
-    "谷歌开源TPU Sync并发布TPU 8tx与8i Max",
-    "受禁英伟达Blackwell现身上海Alice Huang数据中心",
-    "蚂蚁灵波开源LingBot-Map 2.0与导航模型Navi",
-    "Trainium3跑LTX-2.5生成十秒带声视频仅22秒",
-    "InternLM开源全双工语音视频模型Sage-Interaction"
+    "医疗大模型脱离硬件频现千万元级订单"
   ],
-  "date": "2026年11月30日"
+  "date": "2026年12月01日"
 }
